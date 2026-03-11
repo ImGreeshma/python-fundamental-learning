@@ -1,6 +1,6 @@
 import pandas as pd
 import os
-"""
+
 print(pd.__version__)
 
 # create sample data
@@ -21,18 +21,18 @@ print(df[["Name"]]) # Pertain the table structure. Print Name as a table with on
 
 print("***********************************")
 
-with open("C:\\Users\\grees\\OneDrive\\Desktop\\qa_test_data.csv", "r") as test_data:
+with open("qa_test_data.csv", "r") as test_data:
     testData = pd.read_csv(test_data)
     print(testData.head()) # print first 5 rows
     print(testData.shape) # print the dimension
     print(testData.info())
 
-print(os.getcwd())
+print(os.getcwd()) # To get the location where the VS Code is running
 testData = pd.read_csv("qa_test_data.csv")
 print(testData.head()) # print first 5 rows
 print(testData.shape) # print the dimension
 print(testData.info())
-"""
+
 # 1️⃣ Invalid Active policies with Premium = 0
 # 2️⃣ Claims > 100000 but Status not Active
 # 3️⃣ High-risk records (Closed OR Premium = 0 OR ClaimAmount > 100000)

@@ -107,9 +107,6 @@ def passFailCount(rows):
             pass_count += 1
         elif row[2].upper() == "FAIL":
             fail_count += 1
-
-    print("PASS:", pass_count)
-    print("FAIL:", fail_count)
     return pass_count, fail_count
 
 def checkExecutionTime(rows):
@@ -184,15 +181,15 @@ def passPercentPerPriority (rows):
     for key in priority.keys():
         percent = passed[key]/priority[key]*100
         print(f"{key}:{percent}%")
-    
+print ("******************************************************************")    
 def slowestTest(rows):
     slowestTest ={}
     for row in rows:
         slowestTest[row[1]] = float(row[4])
-
+    
     slowestTestCase = max(slowestTest, key=slowestTest.get)
     slowestExecutionTime = slowestTest [slowestTestCase]
-    print(f"Test Name is {slowestTestCase} \nExecution Time {slowestExecutionTime} seconds")
+    print(f"Test Name is {slowestTestCase} \nExecution Time is{slowestExecutionTime} seconds")
 
 
 def priorityWiseStatusReport (rows):

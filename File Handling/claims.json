@@ -1,0 +1,24 @@
+{
+    "claims": [
+        {
+            "id": "C101",
+            "status": "Approved",
+            "amount": 20000
+        },
+        {
+            "id": "C102",
+            "status": "Pending",
+            "amount": 15000
+        },
+        {
+            "id": "C103",
+            "status": "Approved",
+            "amount": 30000
+        },
+        {
+            "id": "C104",
+            "status": "Approved",
+            "amount": 50000
+        }
+    ]
+}

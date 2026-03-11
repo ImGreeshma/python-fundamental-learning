@@ -1,0 +1,3 @@
+Name|Mark
+Greeshma|50
+varsha|30

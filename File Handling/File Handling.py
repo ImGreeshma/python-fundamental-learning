@@ -15,7 +15,7 @@ with open("C:\\Users\\grees\\OneDrive\\Desktop\\qa_reports.txt","w") as report:
     report.write(f"Total FAIL count: {fail_count}")
     report.write(f"\nReport generated on: {str(now)}")
 print("--------------------------------------------------")
-"""
+
 # Count total lines
 # Find failed test names
 # write failed test names to a new file with serial numbers
@@ -27,7 +27,7 @@ now = datetime.datetime.now()
 with open("C:\\Users\\grees\\OneDrive\\Desktop\\qa_logs.txt","r") as file:
     with open("C:\\Users\\grees\\OneDrive\\Desktop\\failed_tests.txt","w") as error_tests:
         line_count = 0
-        s_no =1
+        s_no = 1
         for line in file:
             line_count += 1
             if "FAIL" in line or "Fail" in line or "fail" in line:
@@ -37,4 +37,5 @@ with open("C:\\Users\\grees\\OneDrive\\Desktop\\qa_logs.txt","r") as file:
                 if s_no > 2:
                     break
 print(f"Total line count:", line_count)
+"""
 

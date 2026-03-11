@@ -1,0 +1,11 @@
+PolicyNo,Status,Premium,ClaimAmount,Region
+P1001,Active,1200,0,South
+P1002,Active,0,5000,North
+P1003,Closed,800,150000,East
+P1004,Active,1500,200000,South
+P1005,Closed,0,0,West
+P1006,Active,1000,90000,North
+P1007,Closed,500,0,South
+P1008,Active,0,0,East
+P1002,Active,0,5000,North
+P1004,Active,1500,200000,South

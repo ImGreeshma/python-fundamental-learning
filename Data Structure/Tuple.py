@@ -118,9 +118,9 @@ print(cache)
 # status_code
 # message (optional, default = "NA")
 records = [
-    ("POL001", 200),
+    ("POL001", 200,),
     ("POL002", 404, "Not Found", "2.350 ms"),
-    ("POL003", 201)
+    ("POL003", 201,)
 ]
 for policy_id, status_code, *rest in records:
 	message = rest[0] if rest else "NA"
@@ -161,7 +161,7 @@ d[(1, 2)] = "ok"      # tuple as key
 dic[([1, 2])] = "fail" # list as key (will raise an error)
 print(d)
 print(dic)
-
+"""
 print((1, 10) > (2, 0))
 print((1,5,3) < (1,5,4))
 print((1,2)>(1,2,0))
@@ -177,11 +177,11 @@ print(sorted_tuples_using_second_element)
 
 print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
 def f():
-    return 1,
+    return 1,  # return 1 --> type: int
 
 print(type(f()))
 print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
-"""
+
 # Unpack the tuple
 # Validate:
 # Status code is 200

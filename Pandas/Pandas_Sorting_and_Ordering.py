@@ -16,7 +16,7 @@ print(sorted)
 combined =  dt[(dt["Premium"] > 0) &  (dt["ClaimAmount"] > 0) & (dt["Status"] == "Active")] \
                 .sort_values(by="Premium",ascending =False)
 print(combined)
-
+"""
 # Sort by 2 columns
 sort_mul_col = dt[(dt["ClaimAmount"] > 0) & (dt["Status"] == "Active")] \
                 .sort_values(by=["ClaimAmount","Region"],ascending=[False,True]) \
@@ -140,7 +140,7 @@ print(non_duplicate[(non_duplicate["Status"] == "Active")] \
 print( dt[(dt["Premium"] > 0) & (dt["ClaimAmount"] > 0) & (dt["Status"] == "Active")] \
             .sort_values(by=["ClaimAmount","Region"],ascending=[False,True])
 )
-"""
+
 # ✅ Problem H4 — QA audit style
 # Create two separate outputs:
 # 1️⃣ invalid_policies
@@ -157,3 +157,4 @@ invalid_claims = dt[(dt["ClaimAmount"] > 100000) & (dt["Status"] != "Active")] \
                     .sort_values(by="PolicyNo")
 print(invalid_policies)
 print(invalid_claims)
+

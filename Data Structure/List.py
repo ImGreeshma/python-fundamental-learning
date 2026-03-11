@@ -53,3 +53,9 @@ times.sort()
 print(times[3])
 if(times[-1]>150):  # Check if the highest response time is greater than 150
     print("High response time")
+    
+scores = [85, 92, 78, 95, 88, 73, 90]
+high_score = []
+for score in scores:
+		high_score.append(score > 85) 
+print (high_score)
